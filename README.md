@@ -1,4 +1,4 @@
-# RDC Robot
+# RDC Robot - Team Tetrix
 
 **A legged robot for the In24 EN2533 Robot Design and Competition (ENTC).**
 
