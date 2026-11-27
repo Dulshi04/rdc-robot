@@ -1,4 +1,4 @@
-# RDC Robot - Team Tetrix
+# RDC Robot
 
 **A legged robot for the In24 EN2533 Robot Design and Competition (ENTC).**
 
@@ -28,6 +28,12 @@ The robot runs on an ESP32-S3 and walks on two motor-driven legs. One program ru
 | 3 | Follows the right wall, pushes the box, turns left at the second left wall, then follows the walls to a white line | RIGHT / LEFT / FRONT ToF, IR line array |
 | 4 | Counts junctions to the matching colour line, drops the ball in the box, turns round, and walks to the finish line | IR line array, FRONT ToF, gripper |
 
+<p align="center">
+  <img src="docs/images/arena.png" width="480" alt="Competition arena">
+</p>
+
+The full task rules and arena sizes are in [`docs/Arena_Guidelines.pdf`](docs/Arena_Guidelines.pdf).
+
 ---
 
 ## Repository layout
@@ -35,7 +41,10 @@ The robot runs on an ESP32-S3 and walks on two motor-driven legs. One program ru
 ```
 rdc-robot/
 ├── README.md
-├── docs/images/    photos used in this README
+├── docs/
+│   ├── Arena_Guidelines.pdf   competition arena and task rules
+│   ├── configurations.pdf     pin configuration
+│   └── images/                photos used in this README
 ├── Merge/          final code: all four tasks in one program (flash this one)
 ├── Task1/          task 1 on its own
 ├── Task2/          task 2 on its own
@@ -65,12 +74,6 @@ Each folder is a PlatformIO project with a single `src/main.cpp`. The single-tas
 | Wiring | Everything soldered on one protoboard |
 | Feedback | No wheel encoders and no gyro. Turns end on a sensor event or after a set time. |
 | Width | 165 mm at the widest point |
-
-<p align="center">
-  <img src="docs/images/robot-top.jpg" width="360" alt="Top view">
-  <img src="docs/images/wiring.jpg" width="360" alt="Protoboard wiring">
-</p>
-
 ### Sensor layout
 
 ```
@@ -93,6 +96,8 @@ Each folder is a PlatformIO project with a single `src/main.cpp`. The single-tas
 | TCS34725 | Ball colour after the grab |
 
 ### Pin map (ESP32-S3)
+
+The full pin plan is in [`docs/configurations.pdf`](docs/configurations.pdf). The table below lists the pins the final code uses.
 
 | Function | GPIO |
 |---|---|
@@ -383,7 +388,3 @@ These depend on the floor, battery level, or sensor mounting. Check them first:
 |---|---|
 | | |
 | | |
-
-## Acknowledgements
-
-Arena and task specifications are from the In24 EN2533 Robot Design and Competition rulebook, Department of Electronic and Telecommunication Engineering (ENTC).
