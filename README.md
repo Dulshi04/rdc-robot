@@ -384,7 +384,7 @@ These depend on the floor, battery level, or sensor mounting. Check them first:
 
 ## Team
 
-| Name | Role |
-|---|---|
-| | |
-| | |
+- Nesith Hettiarachchi
+- Thisara Hettige
+- Minindu Pitiduwa
+- Dulshi Ranaweera
