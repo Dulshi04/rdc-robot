@@ -1124,6 +1124,7 @@ void setup() {
       while (true);
     }
     front_pid();
+    //
   }
 
   onJunction = true;            // on R0 facing N: task1 starts here
