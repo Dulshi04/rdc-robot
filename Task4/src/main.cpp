@@ -65,7 +65,7 @@ const int rmotf   = 11;
 const int rmotb   = 12;
 const int lmotspd = 13;
 const int rmotspd = 10;
-
+//
 // 8-channel IR line sensor array (left -> right)
 const int sensor_count = 8;
 const int IR_sensors[sensor_count] = {39, 40, 41, 42, 47, 46, 19, 20};
