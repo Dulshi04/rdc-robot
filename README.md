@@ -74,6 +74,15 @@ Each folder is a PlatformIO project with a single `src/main.cpp`. The single-tas
 | Wiring | Everything soldered on one protoboard |
 | Feedback | No wheel encoders and no gyro. Turns end on a sensor event or after a set time. |
 | Width | 165 mm at the widest point |
+
+### Leg bearings
+
+The first leg joints wobbled. We fixed this by putting a 693ZZ ball bearing (3 mm bore, 8 mm outer diameter, 4 mm wide) in each gap between the joint rods. The legs now move smoothly, without the wobble.
+
+<p align="center">
+  <img src="docs/images/bearing_placement_guide.png" width="600" alt="Where the 693ZZ bearings go in the leg joints">
+</p>
+
 ### Sensor layout
 
 ```
